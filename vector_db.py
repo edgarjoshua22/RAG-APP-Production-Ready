@@ -33,7 +33,7 @@ class QdrantStorage:
         for r in results:
                 payload =getattr(r, "payload", None) or {}
                 text=payload.get("text", "")
-                source=payload.get("source", "")
+                source=payload.get("source_id", "")
                 if text:
                     contexts.append(text)
                     sources.add(source)
