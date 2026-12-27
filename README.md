@@ -2,7 +2,7 @@
 
 ![RAG pipeline demo](docs/demo/rag-pipeline-demo.gif)
 
-[Watch the 21-second demo (MP4)](docs/demo/rag-pipeline-demo.mp4) · demo uses sample documents
+[Watch the 23-second demo (MP4)](docs/demo/rag-pipeline-demo.mp4) · demo uses sample documents
 
 Turns PDFs into a searchable knowledge base for AI answers. Ingestion runs as durable steps, so a failure in one step retries that step without redoing the rest.
 
